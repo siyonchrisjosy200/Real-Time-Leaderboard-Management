@@ -5,6 +5,30 @@ ADS PBL Project
 ## Project Overview
 This project implements a real-time leaderboard management system using Advanced Data Structures. It ranks players based on their scores using Heap Sort and searches for players using Binary Search.
 
+## Objectives
+
+1. To develop a real-time leaderboard management system.
+2. To implement Heap Sort for ranking players based on scores.
+3. To implement Binary Search for efficient player searching.
+4. To dynamically update player scores.
+5. To reduce the time required for sorting and searching leaderboard records.
+
+## Applications
+
+- Online gaming competitions
+- Student ranking systems
+- Sports tournaments
+- Coding competitions
+- Performance tracking systems
+
+## Future Enhancements
+
+- Graphical user interface
+- Live leaderboard updates
+- Database integration
+- User authentication
+- Admin dashboard
+
 ## Technologies Used
 - Python
 - Heap Sort
